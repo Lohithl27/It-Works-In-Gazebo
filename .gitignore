@@ -1,0 +1,6 @@
+.DS_Store
+video/out/
+video/song.mp3
+*.mp4
+*.wav
+video/photo-cutout.png

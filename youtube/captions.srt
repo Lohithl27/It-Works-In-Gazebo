@@ -1,0 +1,171 @@
+1
+00:00:04,050 --> 00:00:06,850
+Hey Claude? Can you debug my robot?
+
+2
+00:00:07,500 --> 00:00:10,300
+Is it the real one or the simulated one?
+
+3
+00:00:10,750 --> 00:00:12,050
+Define "real."
+
+4
+00:00:16,000 --> 00:00:19,800
+Launch file at midnight, Bengaluru's asleep
+
+5
+00:00:20,000 --> 00:00:23,700
+Nav2 got a map and a plan to keep
+
+6
+00:00:23,900 --> 00:00:27,500
+SLAM says I'm here, the wheel says no
+
+7
+00:00:27,550 --> 00:00:31,450
+The robot's in the corner with nowhere to go
+
+8
+00:00:31,550 --> 00:00:35,300
+Your odometry's drifting, but your vibe is on point
+
+9
+00:00:35,400 --> 00:00:39,600
+I'd fix the transform tree, but I don't wanna disappoint
+
+10
+00:00:40,000 --> 00:00:42,450
+Look at it go, in Gazebo
+
+11
+00:00:42,500 --> 00:00:44,200
+Perfect little path, in Gazebo
+
+12
+00:00:44,250 --> 00:00:46,980
+Put it on the table and it spins in place
+
+13
+00:00:47,000 --> 00:00:48,500
+But it works in Gazebo!
+
+14
+00:00:48,550 --> 00:00:51,700
+Flawless, brilliant, never seen a thing so smooth
+
+15
+00:00:51,800 --> 00:00:56,000
+Please don't plug it in, that's the only proof
+
+16
+00:01:16,150 --> 00:01:19,500
+An MTech, a part-time job, a brand called RinoScientist
+
+17
+00:01:20,000 --> 00:01:23,600
+Posting "just shipped" while the wiring's still taped
+
+18
+00:01:23,750 --> 00:01:25,980
+Director of Jumper Wires
+
+19
+00:01:26,000 --> 00:01:28,000
+Senior Duct Tape Architect
+
+20
+00:01:33,100 --> 00:01:35,980
+Click! Build! Launch!
+
+21
+00:01:36,000 --> 00:01:38,350
+Look at it go, in Gazebo
+
+22
+00:01:38,400 --> 00:01:40,200
+Micromouse solved the maze, in Gazebo
+
+23
+00:01:40,250 --> 00:01:42,980
+The real one hit the wall at the very first turn
+
+24
+00:01:43,000 --> 00:01:44,400
+But it works in Gazebo!
+
+25
+00:01:44,600 --> 00:01:47,600
+The real one hit the wall at the very first turn
+
+26
+00:01:47,700 --> 00:01:51,700
+Please don't plug it in, that's the only proof
+
+27
+00:01:51,900 --> 00:01:55,600
+Flawless, brilliant, you should be so proud
+
+28
+00:01:55,800 --> 00:01:59,800
+Say it a little louder for the lab crowd
+
+29
+00:02:00,770 --> 00:02:02,000
+What are your qualifications?
+
+30
+00:02:03,170 --> 00:02:05,300
+I have a SolidWorks cert and a dream.
+
+31
+00:02:05,550 --> 00:02:06,600
+And where are you from?
+
+32
+00:02:06,700 --> 00:02:07,950
+ನಾನು ಕನ್ನಡಿಗ
+
+33
+00:02:08,000 --> 00:02:11,400
+ನಾನು ಕನ್ನಡಿಗ!
+
+34
+00:02:11,500 --> 00:02:13,800
+ಮಂಡ್ಯ ಅಂದ್ರೆ ಇಂಡಿಯಾ
+
+35
+00:02:13,900 --> 00:02:16,000
+ಇಂಡಿಯಾ ಅಂದ್ರೆ ಮಂಡ್ಯ
+
+36
+00:02:16,100 --> 00:02:18,100
+Mandya to the world,
+
+37
+00:02:18,200 --> 00:02:22,100
+now the whole world knows
+
+38
+00:02:22,250 --> 00:02:24,300
+It works in Gazebo!
+
+39
+00:02:29,750 --> 00:02:31,000
+Sim says yes.
+
+40
+00:02:31,100 --> 00:02:33,000
+Real says no.
+
+41
+00:02:33,800 --> 00:02:37,000
+Gazebo! Gazebo! Gazebo!
+
+42
+00:02:49,840 --> 00:02:51,800
+Your battery is at 3%.
+
+43
+00:02:53,220 --> 00:02:54,400
+Hey ChatGPT?

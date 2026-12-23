@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Thumbnail</title>
+<style>html,body{margin:0;background:#050510;overflow:hidden}canvas{display:block}
+@font-face{font-family:Bungee;src:url(engine/fonts/Bungee-Regular.ttf)}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script src="features.js"></script><script src="voice.js"></script><script src="engine/data/geo.js"></script><script src="score.js"></script>
+<script src="lib.js"></script><script src="scenes-a.js"></script><script src="scenes-b.js"></script><script src="scenes-c.js"></script>
+<script>
+// The YouTube thumbnail, drawn with the film's own parts: simulation on the left, the table on the right, you in the middle.
+// With photo-cutout.png (kept out of the repo) the real photo is used; without it, the cartoon.
+const photo = new Image(), ready = new Promise((r) => { photo.onload = () => r(true); photo.onerror = () => r(false); }); photo.src = 'photo-cutout.png';
+Promise.all([ready, document.fonts.load('60px Bungee')]).then(([real]) => {
+  const t = 42.6; R(0, 0, W, H, grad(0, 640, [0, '#0d0b36'], [.6, '#4a2a8a'], [1, '#ff6fa8'])); stars(t, 120, 420); Ci(470, 560, 190, '#ffb35c'); skyline(640, 5, 60, 230, '#241a66', .3, { x1: 960 });
+  R(0, 636, W, 460, '#0b0a30'); camera([0, 3.2, -9], [0, 1.2, 4], 55); grid3(26, 1, CYAN, .7, { w: 3, fade: 40 }); glowAt(300, 900, 620, CYAN, .25);
+  const z = []; for (let y = -20, k = 0; y <= H + 60; y += 60, k++) z.push([W / 2 + (k % 2 ? 34 : -34), y]);
+  c.save(); c.beginPath(); c.moveTo(W + 60, -20); z.forEach((q) => c.lineTo(...q)); c.lineTo(W + 60, H + 60); c.closePath(); c.clip(); planks(900, 0, 1060, H, '#5a2c1a'); glowAt(1500, 560, 900, ORG, .45); c.restore();
+  PL(z, MAG, 34); PL(z, '#fff', 10);
+  R(0, 620, W, 460, grad(620, 1080, [0, 'rgba(5,5,20,0)'], [1, 'rgba(5,5,20,.62)']));
+  smoke(1640, 740, 2, t, 9);
+  if (real) { const k = .7, x = 960 - 730 * k, top = 1080 - 1446 * k; glowAt(960, 560, 620, MAG, .3); c.imageSmoothingQuality = 'high'; c.drawImage(photo, x, top, photo.width * k, photo.height * k); }
+  else you(960, 1110, 2.25, 1.2, { mood: 'sly', look: .9, tilt: 2 });
+  robot2(275, 985, 1.62, 0, { clean: 1, look: [.7, -.4] }); robot2(1625, 965, 1.62, -14, { dead: 1 });
+  slam('IT WORKS', 392, 235, 122, CYAN, { rot: -5, ext: 18, extc: '#0c3a66' }); slam('IN GAZEBO', 400, 385, 84, GREEN, { rot: -5, ext: 12, extc: '#0b4a2a' });
+  slam('NOPE', 1545, 245, 190, RED, { rot: 5, ext: 20, extc: '#4a0b16' }); slam('ON MY TABLE', 1550, 400, 78, ORG, { rot: 5, ext: 12, extc: '#4a2208' });
+  vign(.3);
+});
+</script></body></html>

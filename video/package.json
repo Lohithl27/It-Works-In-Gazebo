@@ -1,0 +1,10 @@
+{
+  "name": "it-works-in-gazebo",
+  "private": true,
+  "description": "The music video for It Works in Gazebo. Every frame is drawn in code.",
+  "scripts": {
+    "stills": "node engine/render.js stills",
+    "video": "FPS=60 JPEG=1 node engine/render.js video 7",
+    "captions": "node tools/captions.js"
+  }
+}
