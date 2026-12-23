@@ -1,6 +1,8 @@
 # It Works in Gazebo
 
-![It Works in Gazebo: it works in Gazebo, nope on my table](thumbnail.jpg)
+[![It Works in Gazebo: watch on YouTube](thumbnail.jpg)](https://youtu.be/f4yPq6zxHYI)
+
+**▶ [Watch it on YouTube](https://youtu.be/f4yPq6zxHYI)**
 
 > Hey Claude? Can you debug my robot?
 > Is it the real one or the simulated one?
@@ -66,7 +68,7 @@ npm run video                             # all 10,486 frames, saved as out/vide
 - 39 shots, 43 timed lines in English and Kannada
 - 1 robot that works, in Gazebo
 
-The audio and the finished video aren't in this repo.
+The audio and the finished video aren't in this repo. The video is [on YouTube](https://youtu.be/f4yPq6zxHYI).
 
 ## Credits
 
